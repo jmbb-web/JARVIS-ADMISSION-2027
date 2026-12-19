@@ -1,6 +1,8 @@
 import urllib.request, hashlib, json, pathlib, datetime, re
 from html import unescape
 sites = {"Masan":"https://www.masan.ac.kr","Kyungnam":"https://ipsi.kyungnam.ac.kr/","Kosin":"https://www.kosin.ac.kr","Inje":"https://iphak.inje.ac.kr","Dongeui":"https://ipsi.deu.ac.kr","Ulsan":"https://iphak.ulsan.ac.kr/main","Changwon":"https://www.changwon.ac.kr/ipsi/main.do","Gimcheon":"https://www.gimcheon.ac.kr","Youngsan":"https://www.ysu.ac.kr"}
+for source in json.loads(pathlib.Path("sources.json").read_text())["official"]:
+    sites[source["name"]]=source["url"]
 p=pathlib.Path("status.json")
 old=json.loads(p.read_text()) if p.exists() else {}
 out={}
