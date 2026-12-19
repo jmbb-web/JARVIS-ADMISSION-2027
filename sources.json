@@ -1,0 +1,30 @@
+{
+  "official": [
+    {
+      "name": "Kosin 2027 guide",
+      "url": "https://www.kosin.ac.kr/dream/?idx=3019&mode=view&pCode=MN7000055"
+    },
+    {
+      "name": "Youngsan Adiga",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0003193"
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Masan",
+      "url": "https://mogozip.com/daeip-info/editorial-college-2027-jeongsi-0000470"
+    },
+    {
+      "name": "Gimcheon",
+      "url": "https://mogozip.com/daeip-info/editorial-guide-2027-jeongsi-0000241"
+    },
+    {
+      "name": "Kosin",
+      "url": "https://mogozip.com/daeip-info/editorial-guide-2027-jeongsi-0000071"
+    },
+    {
+      "name": "Youngsan",
+      "url": "https://mogozip.com/daeip-info/editorial-guide-2027-jeongsi-0003193"
+    }
+  ]
+}
