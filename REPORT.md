@@ -4,17 +4,17 @@ Automated page-change signals only; not verified admission results.
 
 | Source | Status | Link |
 |---|---|---|
-| Masan | changed | [Source](https://www.masan.ac.kr) |
-| Kyungnam | changed | [Source](https://ipsi.kyungnam.ac.kr/) |
-| Kosin | changed | [Source](https://www.kosin.ac.kr) |
+| Masan | unchanged | [Source](https://www.masan.ac.kr) |
+| Kyungnam | unchanged | [Source](https://ipsi.kyungnam.ac.kr/) |
+| Kosin | unchanged | [Source](https://www.kosin.ac.kr) |
 | Inje | error | [Source](https://iphak.inje.ac.kr) |
-| Dongeui | changed | [Source](https://ipsi.deu.ac.kr) |
+| Dongeui | unchanged | [Source](https://ipsi.deu.ac.kr) |
 | Ulsan | error | [Source](https://iphak.ulsan.ac.kr/main) |
-| Changwon | changed | [Source](https://www.changwon.ac.kr/ipsi/main.do) |
-| Gimcheon | changed | [Source](https://www.gimcheon.ac.kr) |
-| Youngsan | changed | [Source](https://www.ysu.ac.kr) |
+| Changwon | unchanged | [Source](https://www.changwon.ac.kr/ipsi/main.do) |
+| Gimcheon | unchanged | [Source](https://www.gimcheon.ac.kr) |
+| Youngsan | unchanged | [Source](https://www.ysu.ac.kr) |
 | Kosin 2027 guide | changed | [Source](https://www.kosin.ac.kr/dream/?idx=3019&mode=view&pCode=MN7000055) |
-| Youngsan Adiga | changed | [Source](https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0003193) |
+| Youngsan Adiga | unchanged | [Source](https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0003193) |
 
 ## Manual verification queue
 - Official final intake and rollover
