@@ -6,7 +6,7 @@ Automated page-change signals only; not verified admission results.
 |---|---|---|
 | Masan | unchanged | [Source](https://www.masan.ac.kr) |
 | Kyungnam | unchanged | [Source](https://ipsi.kyungnam.ac.kr/) |
-| Kosin | changed | [Source](https://www.kosin.ac.kr) |
+| Kosin | unchanged | [Source](https://www.kosin.ac.kr) |
 | Inje | error | [Source](https://iphak.inje.ac.kr) |
 | Dongeui | unchanged | [Source](https://ipsi.deu.ac.kr) |
 | Ulsan | changed | [Source](https://iphak.ulsan.ac.kr/main) |
