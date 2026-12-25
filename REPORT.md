@@ -9,12 +9,12 @@ Automated page-change signals only; not verified admission results.
 | Kosin | changed | [Source](https://www.kosin.ac.kr) |
 | Inje | error | [Source](https://iphak.inje.ac.kr) |
 | Dongeui | unchanged | [Source](https://ipsi.deu.ac.kr) |
-| Ulsan | unchanged | [Source](https://iphak.ulsan.ac.kr/main) |
+| Ulsan | changed | [Source](https://iphak.ulsan.ac.kr/main) |
 | Changwon | changed | [Source](https://www.changwon.ac.kr/ipsi/main.do) |
 | Gimcheon | unchanged | [Source](https://www.gimcheon.ac.kr) |
 | Youngsan | changed | [Source](https://www.ysu.ac.kr) |
 | Kosin 2027 guide | error | [Source](https://www.kosin.ac.kr/dream/?idx=3019&mode=view&pCode=MN7000055) |
-| Youngsan Adiga | changed | [Source](https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0003193) |
+| Youngsan Adiga | unchanged | [Source](https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2027&unvCd=0003193) |
 
 ## Manual verification queue
 - Official final intake and rollover
