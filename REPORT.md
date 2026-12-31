@@ -4,12 +4,12 @@ Automated page-change signals only; not verified admission results.
 
 | Source | Status | Link |
 |---|---|---|
-| Masan | unchanged | [Source](https://www.masan.ac.kr) |
-| Kyungnam | unchanged | [Source](https://ipsi.kyungnam.ac.kr/) |
+| Masan | changed | [Source](https://www.masan.ac.kr) |
+| Kyungnam | changed | [Source](https://ipsi.kyungnam.ac.kr/) |
 | Kosin | changed | [Source](https://www.kosin.ac.kr) |
 | Inje | error | [Source](https://iphak.inje.ac.kr) |
 | Dongeui | unchanged | [Source](https://ipsi.deu.ac.kr) |
-| Ulsan | changed | [Source](https://iphak.ulsan.ac.kr/main) |
+| Ulsan | unchanged | [Source](https://iphak.ulsan.ac.kr/main) |
 | Changwon | changed | [Source](https://www.changwon.ac.kr/ipsi/main.do) |
 | Gimcheon | unchanged | [Source](https://www.gimcheon.ac.kr) |
 | Youngsan | changed | [Source](https://www.ysu.ac.kr) |
